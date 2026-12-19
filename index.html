@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-th="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>OMARX AI — YOUR INTELLIGENCE. YOUR UNIVERSE.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23e8eefc'/%3E%3Cpath fill='%23000' d='M14 8h20l16 26 16-26h20L60 50l26 42H66L50 66 34 92H14l26-42z'/%3E%3C/svg%3E">
+<!-- OMARX AI | Created by OMAR IBRAHIM EID — FOUNDER & CREATOR | Single file: HTML + CSS + JS -->
+<style>
+:root{--bg:#f4f1ea;--p:#fff;--p2:#ebe7dd;--b:#dcd6c8;--t:#121212;--m:#6d675b;--a:#c6ff3d;--ink:#121212;--inkt:#f4f1ea;--sd:#0c0c0d;--sdt:#f4f1ea;--sdm:#8e8a80;--pg:rgba(255,255,255,.82);--d:ui-serif,Georgia,"Times New Roman",serif}
+[data-th=dark]{--bg:#0b0b0c;--p:#161617;--p2:#202022;--b:#2c2c2f;--t:#f4f1ea;--m:#9c978b;--ink:#f4f1ea;--inkt:#121212;--sd:#000;--pg:rgba(22,22,23,.82)}
+*{box-sizing:border-box;margin:0;scrollbar-width:thin}
+body{font:15px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--t);height:100vh;height:100dvh;overflow:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--p);border:1px solid var(--b);border-radius:99px;padding:7px 14px;transition:.15s}
+button:hover{border-color:var(--ink)}
+.pri{background:var(--a);color:#121212;border:0;font-weight:700}.pri:hover{filter:brightness(.95)}
+input,textarea,select{background:var(--p);border:1px solid var(--b);border-radius:14px;padding:10px 12px;width:100%;margin:4px 0 10px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--a);border-color:var(--ink)}
+.lg{width:36px;height:36px;padding:6px;background:#f4f1ea;border-radius:11px;box-shadow:0 0 0 1px var(--b)}
+.big{width:132px;height:132px;padding:22px;border-radius:34px;background:var(--a);box-shadow:none}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.card,#empty,.hero,.ov.on .dlg{animation:up .4s ease backwards}
+#spl{position:fixed;inset:0;z-index:99;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .5s,visibility .5s}#spl.h{opacity:0;visibility:hidden}#spl b{letter-spacing:7px}
+#spl i{width:150px;height:4px;background:var(--p2);border-radius:4px;overflow:hidden;position:relative}#spl i:after{content:"";position:absolute;top:0;bottom:0;width:40%;background:var(--ink);border-radius:4px;animation:ld 1s ease-in-out infinite alternate}@keyframes ld{from{inset-inline-start:0}to{inset-inline-start:60%}}
+#land{height:100%;overflow:auto;background:radial-gradient(620px 420px at 88% 6%,rgba(198,255,61,.35),transparent 65%),var(--bg)}
+nav{position:sticky;top:10px;z-index:3;display:flex;align-items:center;gap:8px;max-width:980px;margin:10px auto;padding:7px 8px 7px 14px;background:var(--pg);backdrop-filter:blur(12px);border:1px solid var(--b);border-radius:99px}
+nav b{letter-spacing:4px;margin-inline-end:auto;font-size:14px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:36px;max-width:980px;margin:0 auto;padding:54px 20px 30px}
+.hero h1{font:700 clamp(40px,10.5vw,96px)/.98 var(--d);letter-spacing:-.03em;text-transform:uppercase}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 60%,var(--a) 60%)}
+.hero p{color:var(--m);max-width:520px;margin:18px 0 26px;font-size:17px}
+#go{padding:14px 26px;font-size:16px;background:var(--ink);color:var(--inkt);border:0}#go:after{content:" →"}[dir=rtl] #go:after{content:" ←"}
+.hero .big{animation:fl 6s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-12px) rotate(4deg)}}
+.grid{counter-reset:c;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:14px;max-width:980px;margin:10px auto;padding:0 20px}
+.card{counter-increment:c;background:var(--p);border:1px solid var(--b);border-radius:24px;padding:20px;transition:.2s}.card:hover{transform:translateY(-4px)}
+.card:before{content:"0" counter(c);display:block;font:600 12px ui-monospace,monospace;color:var(--m);margin-bottom:22px}
+.card h3{font:700 22px var(--d)}.card p{color:var(--m);font-size:13px;margin-top:4px}
+.card:first-child{grid-column:span 2;grid-row:span 2;background:var(--ink);color:var(--inkt)}.card:first-child h3{font-size:34px}.card:first-child p,.card:first-child:before{color:var(--a)}
+.card:nth-child(7){grid-column:span 2}
+.sg{display:block;color:var(--m);font-size:12px;text-align:center;padding:22px 10px}
+.lk{background:none;border:0;color:var(--m);padding:0 6px;text-decoration:underline;text-underline-offset:3px}
+#app{display:none;height:100%}#app.on{display:flex}
+aside{width:286px;background:var(--sd);color:var(--sdt);display:flex;flex-direction:column;padding:14px;gap:10px;z-index:5}
+aside button{background:transparent;color:inherit;border-color:rgba(255,255,255,.16)}aside button:hover{border-color:var(--a)}
+aside .pri{background:var(--a);color:#121212;border:0;padding:11px}
+aside .lk{color:var(--sdm);border:0;padding:0 5px;font-size:12px}aside .sg{color:var(--sdm);padding:6px}
+#list{flex:1;overflow:auto}
+.it{display:flex;align-items:center;gap:6px;padding:9px 12px;border-radius:14px;cursor:pointer}.it:hover{background:rgba(255,255,255,.08)}.it.on{background:var(--a);color:#121212}
+.it span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.it button{padding:0 6px;border:0!important;background:none;color:inherit;opacity:.6}
+main{position:relative;flex:1;display:flex;flex-direction:column;min-width:0;background:radial-gradient(520px 320px at 92% 0,rgba(198,255,61,.22),transparent 70%),var(--bg)}
+.top{display:flex;align-items:center;gap:8px;padding:12px 16px}.top button{width:40px;height:40px;padding:0;border-radius:50%;font-size:16px}#bm{display:none}
+#cs{font-size:12px;color:var(--m);background:var(--p);border:1px solid var(--b);border-radius:99px;padding:3px 11px}#cs:before{content:"●";margin-inline-end:6px;color:var(--c,#888)}
+main.e{justify-content:center}main.e .top{position:absolute;inset-inline:0;top:0}main.e #msgs,main:not(.e) #empty{display:none}
+#msgs{flex:1;overflow:auto;padding:6px 16px}.w{width:100%;max-width:800px;margin:0 auto}
+#empty{text-align:center;padding:10px 16px}#empty .big{width:88px;height:88px;padding:15px;border-radius:26px;margin-bottom:18px}
+#empty h2{font:600 12px system-ui;letter-spacing:6px;color:var(--m)}
+#empty h3{font:700 clamp(30px,6.5vw,54px)/1.1 var(--d);letter-spacing:-.02em;margin:8px 0}
+#empty p{color:var(--m);font-size:18px}
+.sug{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 10px}
+.sug button{text-align:start;font-size:14px;line-height:1.45;color:var(--t);background:var(--p);padding:14px 16px;border-radius:20px;min-height:64px}.sug button:hover{background:var(--a);border-color:var(--ink);color:#121212;transform:translateY(-2px)}
+.m{display:flex;gap:12px;margin:22px 0}.m.user{flex-direction:row-reverse}.m.user>div:first-child{display:none}.m.assistant>div:first-child{flex:none}
+.bd{flex:0 1 auto;min-width:0}.m.assistant .bd{flex:1}
+.m.user .bd{background:var(--ink);color:var(--inkt);border-radius:22px;padding:10px 18px;max-width:85%}
+.md{white-space:pre-wrap;word-break:break-word;font-size:16px;line-height:1.8}
+.md li{display:list-item;list-style:disc inside}.md h4{font:700 18px var(--d);margin:10px 0 2px}.md a{color:inherit;text-underline-offset:3px}
+.md code{background:var(--p2);padding:1px 6px;border-radius:6px;unicode-bidi:plaintext;font-size:.9em}.m.user .md code{background:rgba(127,127,127,.3)}
+.md pre{position:relative;background:#0c0c0d;color:#f4f1ea;border:1px solid var(--b);border-radius:16px;padding:38px 14px 14px;margin:10px 0;overflow:auto;white-space:pre;direction:ltr;text-align:left;font:13px/1.6 ui-monospace,Consolas,monospace}
+.md pre code{background:none;padding:0;font-size:inherit}.cp{position:absolute;top:8px;inset-inline-end:8px;padding:2px 10px;font-size:12px;background:var(--a);color:#121212;border:0}
+.ac button{border:0;background:none;padding:2px 8px;opacity:.6}.ac button:hover{opacity:1}
+.f{display:inline-block;background:var(--p2);color:var(--t);border-radius:99px;padding:2px 10px;font-size:12px;margin:0 3px 6px}
+#box{padding:8px 16px 4px}
+.row{display:flex;gap:6px;align-items:flex-end;background:var(--p);border:1px solid var(--b);border-radius:28px;padding:8px;box-shadow:0 10px 34px rgba(0,0,0,.08)}
+.row textarea{border:0;background:none;margin:0;resize:none;max-height:180px;flex:1;outline:none;padding:10px 12px}.row textarea:focus{outline:0}
+.row button{width:44px;height:44px;padding:0;border-radius:50%;font-size:17px;flex:none}
+.chips{display:flex;gap:6px;overflow:auto;padding-bottom:10px}.chip{white-space:nowrap;font-size:13px;padding:5px 14px}.chip.on{background:var(--ink);color:var(--inkt);border-color:var(--ink)}
+.ov{display:none;position:fixed;inset:0;background:rgba(10,10,10,.5);backdrop-filter:blur(4px);z-index:9;align-items:center;justify-content:center;padding:14px}.ov.on{display:flex}
+.dlg{background:var(--p);border:1px solid var(--b);border-radius:28px;padding:24px;width:100%;max-width:500px;max-height:90vh;overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.dlg h3{font:700 24px var(--d);margin-bottom:12px}.tx{color:var(--m);white-space:pre-wrap;font-size:14px;margin-bottom:12px}.er{color:#d33;font-size:13px}
+.gi{max-width:100%;width:420px;border-radius:18px;display:block;margin:6px 0;background:var(--p2);min-height:120px}
+#cv{width:100%;border-radius:14px;background:var(--p2);margin-bottom:8px}#ed .dlg button{margin:0 2px 6px}#ed input[type=range]{padding:0;margin:2px 0 8px}
+@media(max-width:800px){aside{position:fixed;inset-block:0;inset-inline-start:0;transform:translateX(100%);transition:.25s}[dir=ltr] aside{transform:translateX(-100%)}aside.o{transform:none!important;box-shadow:0 0 60px rgba(0,0,0,.5)}#bm{display:block}}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.card:nth-child(7){grid-column:span 2}.hero{flex-direction:column-reverse;align-items:flex-start}}
+@media(max-width:560px){.sug{grid-template-columns:1fr}}
+@media(max-width:480px){nav b{display:none}nav .lg{margin-inline-end:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="spl"><svg class="lg big"><use href="#xl"/></svg><b>OMARX AI</b><i></i></div>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="lgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b303c"/><stop offset=".5" stop-color="#0a0c12"/><stop offset="1" stop-color="#000"/></linearGradient></defs><symbol id="xl" viewBox="0 0 100 100"><path fill="url(#lgd)" d="M14 8h20l16 26 16-26h20L60 50l26 42H66L50 66 34 92H14l26-42z"/></symbol></svg>
+
+<section id="land">
+<nav><svg class="lg"><use href="#xl"/></svg><b>OMARX AI</b><button id="lt">🌓</button><button id="ll"></button><button id="lli" data-i="login"></button><button id="lsu" class="pri" data-i="signup"></button></nav>
+<div class="hero"><div><h1>YOUR<br>INTELLIGENCE.<br><em>YOUR UNIVERSE.</em></h1><p data-i="tag"></p><button id="go" data-i="start"></button></div><svg class="lg big"><use href="#xl"/></svg></div>
+<div class="grid" id="fc"></div>
+<small class="sg"><button class="lk" data-pg="about" data-i="about"></button>·<button class="lk" data-pg="privacy" data-i="privacy"></button>·<button class="lk" data-pg="terms" data-i="terms"></button>·<button class="lk" data-pg="contact" data-i="contact"></button><br>OMARX AI — YOUR INTELLIGENCE. YOUR UNIVERSE.<br>Created by OMAR IBRAHIM EID · FOUNDER &amp; CREATOR<br><a class="lk" href="tel:+201120308835" dir="ltr">📞 01120308835</a></small>
+</section>
+
+<section id="app">
+<aside id="sd"><button id="nc" class="pri" data-i="nw"></button><div id="list"></div><div id="usr" class="it" style="cursor:default"></div><div style="text-align:center"><button class="lk" data-pg="about" data-i="about"></button><button class="lk" data-pg="privacy" data-i="privacy"></button><button class="lk" data-pg="terms" data-i="terms"></button><button class="lk" data-pg="contact" data-i="contact"></button></div><small class="sg" style="padding:6px">OMARX AI<br>Created by OMAR IBRAHIM EID</small></aside>
+<main id="mn" class="e">
+<div class="top"><button id="bm">☰</button><button id="bh">⌂</button><span id="cs"></span><span style="flex:1"></span><button id="be">✂️</button><button id="bs">⚙</button></div>
+<div id="empty" class="w"><svg class="lg big"><use href="#xl"/></svg><h2>OMARX AI</h2><h3 id="gr"></h3><p data-i="hi"></p><div class="sug" id="sg"></div></div>
+<div id="msgs"><div id="ml" class="w"></div></div>
+<div id="box" class="w"><div id="ats"></div><div id="ch" class="chips"></div>
+<div class="row"><textarea id="in" rows="1" data-p="ph"></textarea><button id="clip">📎</button><button id="mic">🎤</button><button id="snd" class="pri">➤</button></div>
+<small class="sg" style="padding:8px">OMARX AI · YOUR INTELLIGENCE. YOUR UNIVERSE. · Created by OMAR IBRAHIM EID</small></div>
+<input type="file" id="file" multiple hidden>
+</main>
+</section>
+
+<div class="ov" id="auth"><div class="dlg"><h3 id="atl"></h3><input id="nm" data-p="name"><input id="em" type="email" data-p="email" dir="ltr"><input id="pw" type="password" data-p="pass" dir="ltr"><div class="er" id="ae"></div><small class="tx" data-i="loc"></small><button id="ok" class="pri" style="width:100%"></button><p style="text-align:center;margin-top:10px"><button class="lk" id="sw"></button><button class="lk" data-cl data-i="close"></button></p></div></div>
+
+<div class="ov" id="sett"><div class="dlg"><h3 data-i="set"></h3>
+<label data-i="lang"></label><select id="s_lang"><option value="ar">العربية</option><option value="en">English</option></select>
+<label data-i="theme"></label><select id="s_th"><option value="dark">Dark / داكن</option><option value="light">Light / فاتح</option></select>
+<label data-i="pv"></label><select id="s_pv"><option value="free">OMARX Free (no key)</option><option value="demo">Demo</option><option value="openai">OpenAI-compatible</option><option value="anthropic">Anthropic (Claude)</option></select>
+<label data-i="pre"></label><select id="s_pre"><option value="">—</option><option value="https://api.groq.com/openai/v1">Groq</option><option value="https://openrouter.ai/api/v1">OpenRouter</option><option value="https://generativelanguage.googleapis.com/v1beta/openai">Google Gemini</option><option value="https://api.openai.com/v1">OpenAI</option><option value="http://localhost:11434/v1">Ollama (local)</option></select>
+<label data-i="url"></label><input id="s_url" dir="ltr">
+<label data-i="key"></label><input id="s_key" type="password" dir="ltr" autocomplete="off">
+<label data-i="model"></label><input id="s_model" dir="ltr" placeholder="claude-sonnet-5-5 / model-id">
+<small class="er" data-i="wk"></small><br><br><button id="tc" data-i="test"></button> <small id="tr"></small><br><br>
+<label data-i="sys"></label><textarea id="s_sys" rows="2"></textarea>
+<label><input type="checkbox" id="s_mem" style="width:auto;margin:0 6px"><span data-i="mem"></span></label><textarea id="s_mt" rows="2" data-p="memp"></textarea>
+<button id="ex" data-i="exp"></button> <button id="dl" data-i="del"></button> <button id="sv" class="pri" data-i="save"></button> <button data-cl data-i="close"></button></div></div>
+
+<div class="ov" id="ed"><div class="dlg"><h3 data-i="edt"></h3>
+<canvas id="cv" width="300" height="160"></canvas>
+<button id="e_open" class="pri" data-i="eopen"></button><input type="file" id="e_f" accept="image/*" hidden>
+<label data-i="eb"></label><input type="range" id="e_b" min="40" max="160" value="100">
+<label data-i="ec"></label><input type="range" id="e_c" min="40" max="160" value="100">
+<label data-i="es"></label><input type="range" id="e_s" min="0" max="200" value="100">
+<label data-i="el"></label><input type="range" id="e_l" min="0" max="10" value="0">
+<button id="e_g">B/W</button><button id="e_p">Sepia</button><button id="e_r">⟳</button><button id="e_x">⇋</button>
+<input id="e_t" data-p="etp"><button id="e_ta" data-i="eadd"></button>
+<button id="e_dl" class="pri" data-i="edl"></button> <button data-cl data-i="close"></button></div></div>
+<div class="ov" id="pg"><div class="dlg"><h3 id="pt"></h3><div class="tx" id="pb"></div><button data-cl data-i="close"></button></div></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],X='<svg class="lg"><use href="#xl"/></svg>';
+const T={ar:{pre:'خدمة جاهزة (تملأ الرابط)',contact:'تواصل معنا',c_contact:'للتواصل مع المؤسس OMAR IBRAHIM EID:\n📞 01120308835',hello:'أهلًا',s1:'اعمل لي خطة محتوى لهذا الشهر',s2:'لخّص لي ملف PDF (أرفقه بزر 📎)',s3:'ساعدني أكتب إيميل لفريقي',s4:'اشرح لي هذا الكود',test:'اختبار الاتصال',ok:'الاتصال يعمل ✔',e401:'المفتاح غير صحيح أو غير مصرّح له',e404:'اسم النموذج أو الرابط غير صحيح',e429:'وصلت حد الاستخدام، استنّى شوية',enet:'تعذّر الاتصال: تأكد من الإنترنت أو افتح الملف من رابط https',sd:'تجريبي',so:'متصل',se:'خطأ',tag:'مساعدك الذكي للمحادثة والبرمجة وتحليل الصور والمستندات والبحث والصوت — في مكان واحد.',m_image:'رسم|أنشئ صورة من وصف نصي',edt:'محرر الصور',eopen:'اختر صورة',eb:'السطوع',ec:'التباين',es:'التشبع',el:'ضبابية',etp:'اكتب نصًا لإضافته على الصورة',eadd:'إضافة النص',edl:'حفظ الصورة',eimg:'تعذّر تحميل الصورة، جرّب مرة تانية',start:'ابدأ المحادثة',login:'دخول',signup:'إنشاء حساب',logout:'خروج',nw:'+ محادثة جديدة',hi:'كيف أقدر أساعدك اليوم؟',ph:'اكتب رسالتك…',set:'الإعدادات',lang:'اللغة',theme:'المظهر',pv:'مزوّد الذكاء الاصطناعي',url:'رابط الـAPI أو الـProxy',key:'مفتاح API (فاضي لو بتستخدم Proxy)',model:'اسم النموذج',wk:'⚠ المفتاح يتحفظ في متصفحك فقط. للموقع العام استخدم Proxy آمن (راجع ملف الشرح).',sys:'تعليمات مخصصة',mem:'ذاكرة اختيارية — أوافق على حفظ ملاحظاتي واستخدامها',memp:'مثال: اسمي عمر، أحب الشرح المبسط',exp:'تصدير المحادثات',del:'حذف كل بياناتي',save:'حفظ',close:'إغلاق',copy:'نسخ',name:'الاسم',email:'البريد',pass:'كلمة المرور (6+)',about:'عن المشروع',privacy:'الخصوصية',terms:'الشروط',loc:'الحسابات محلية داخل هذا المتصفح فقط.',bad:'بيانات غير صالحة',exists:'الحساب موجود',wrong:'بيانات خاطئة',nov:'المتصفح لا يدعم الصوت',nom:'اكتب اسم النموذج من الإعدادات',cf:'حذف المحادثة؟',cfa:'حذف كل البيانات نهائيًا؟',an:'حلل المرفق',
+demo:'وضع تجريبي: لا يوجد نموذج ذكاء اصطناعي متصل بعد. افتح الإعدادات ⚙ واربط مزوّد API (أو رابط Proxy) لتحصل على ردود حقيقية.',
+m_chat:'محادثة|ذكية بالعربية والإنجليزية',m_code:'أكواد|كتابة وشرح وإصلاح',m_vision:'صور|تحليل الصور وقراءة نصوصها',m_docs:'مستندات|تلخيص PDF والأسئلة عنها',m_research:'بحث|مصادر وروابط حقيقية',m_voice:'صوت|تحدث واسمع الردود',m_creative:'إبداع|أفكار ومحتوى وسيناريو',
+c_about:'OMARX AI منصة مساعد ذكاء اصطناعي بهوية مستقلة.\nالمؤسس والمطوّر: OMAR IBRAHIM EID.\nللتواصل: 01120308835\nThe Beginning of Something Intelligent.',
+c_privacy:'• المحادثات تُحفظ في متصفحك فقط ولا يراها مستخدم آخر.\n• رسائلك تُرسل فقط لمزوّد الذكاء الاصطناعي الذي تختاره.\n• الذاكرة اختيارية بموافقتك، وتقدر تحذف كل شيء من الإعدادات.',
+c_terms:'• الذكاء الاصطناعي قد يخطئ، راجع المعلومات المهمة.\n• ممنوع الاستخدام الضار أو غير القانوني.\n• بعض المزوّدين يطلبون رسومًا والخطط المجانية لها حدود.\n• الخدمة كما هي بدون ضمانات.'},
+en:{pre:'Quick preset (fills the URL)',contact:'Contact Us',c_contact:'Contact the founder, OMAR IBRAHIM EID:\n📞 01120308835',hello:'Hello',s1:'Create a content plan for this month',s2:'Summarize a PDF document (attach it with 📎)',s3:'Help me write an email to my team',s4:'Explain this code',test:'Test connection',ok:'Connection works ✔',e401:'Invalid key or not authorized',e404:'Wrong model name or URL',e429:'Usage limit reached, wait a bit',enet:'Connection failed: check your internet, or open the file over https',sd:'Demo',so:'Connected',se:'Error',tag:'Chat, code, vision, documents, research and voice — one assistant.',m_image:'Draw|Create an image from a text prompt',edt:'Photo editor',eopen:'Choose image',eb:'Brightness',ec:'Contrast',es:'Saturation',el:'Blur',etp:'Text to add on the image',eadd:'Add text',edl:'Save image',eimg:'Image failed to load, try again',start:'Start chatting',login:'Log in',signup:'Sign up',logout:'Log out',nw:'+ New chat',hi:'How can I help you today?',ph:'Type your message…',set:'Settings',lang:'Language',theme:'Theme',pv:'AI provider',url:'API / proxy base URL',key:'API key (empty when using a proxy)',model:'Model name',wk:'⚠ The key is stored in your browser only. For a public site use a secure proxy (see the guide).',sys:'Custom instructions',mem:'Optional memory — I consent to saving and using my notes',memp:'e.g. My name is Omar, I like simple explanations',exp:'Export chats',del:'Delete all my data',save:'Save',close:'Close',copy:'Copy',name:'Name',email:'Email',pass:'Password (6+)',about:'About Us',privacy:'Privacy Policy',terms:'Terms of Service',loc:'Accounts are local to this browser only.',bad:'Invalid data',exists:'Account exists',wrong:'Wrong credentials',nov:'Voice not supported in this browser',nom:'Set a model name in Settings',cf:'Delete this chat?',cfa:'Delete all data permanently?',an:'Analyze the attachment',
+demo:'Demo mode: no AI model is connected yet. Open Settings ⚙ and connect an API provider (or your proxy URL) to get real answers.',
+m_chat:'Chat|Smart, Arabic and English',m_code:'Code|Write, explain, debug',m_vision:'Vision|Analyze images, read their text',m_docs:'Docs|Summarize PDFs, ask questions',m_research:'Research|Real sources and links',m_voice:'Voice|Speak and hear answers',m_creative:'Creative|Ideas, content, scripts',
+c_about:'OMARX AI is an AI assistant platform with its own identity.\nFounder & Creator: OMAR IBRAHIM EID.\nContact: 01120308835\nThe Beginning of Something Intelligent.',
+c_privacy:'• Chats are stored only in your browser; no other user can see them.\n• Your messages go only to the AI provider you choose.\n• Memory is optional and needs your consent; delete everything in Settings.',
+c_terms:'• AI can make mistakes; verify important information.\n• No harmful or illegal use.\n• Some providers charge fees; free plans have limits.\n• The service is provided as is, without warranties.'}};
+const MP={chat:'',code:'Focus on code: write, explain and debug, using fenced code blocks.',vision:'Analyze attached images and diagrams carefully and read any text in them.',docs:'Summarize and answer questions about the attached documents using only what they contain.',research:'Research mode: cite URLs only if you truly have them; never invent sources.',creative:'Be imaginative: ideas, content writing, scripts.'};
+let D={},cid=0,mode='chat',att=[],busy=0,ctrl,su=0;
+try{D=JSON.parse(localStorage.omx||'{}')}catch(e){}
+D.u=D.u||{};D.c=D.c||{};D.m=D.m||{};D.cur=D.cur||'guest';
+D.cfg=Object.assign({lang:'ar',th:'light',pv:'free',url:'https://api.openai.com/v1',key:'',model:'',sys:'',mem:false},D.cfg);
+if(D.v!=3){if(D.v!=2)D.cfg.th='light';if(D.cfg.pv=='demo')D.cfg.pv='free';D.v=3}
+const FREE='https://text.pollinations.ai/openai';
+const C=D.cfg,t=k=>T[C.lang][k]||k,chats=()=>D.c[D.cur]=D.c[D.cur]||[],cur=()=>chats().find(c=>c.id==cid);
+const save=()=>{try{localStorage.omx=JSON.stringify(D,(k,v)=>k=='i'?undefined:v)}catch(e){}};
+const op=s=>$(s).classList.add('on'),cl=s=>$(s).classList.remove('on');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const full=m=>m.c+(m.f||[]).join('');
+const SP=()=>`You are OMARX AI, an AI assistant platform created by OMAR IBRAHIM EID (Founder & Creator). Reply in the user's language (Arabic dialects welcome). Be accurate, well-structured and honest about your limits; never invent facts or sources. If asked what model powers you, say OMARX AI runs on an AI model connected through an API. ${MP[mode]} ${C.sys} ${C.mem&&D.m[D.cur]?'User-approved memory notes: '+D.m[D.cur]:''}`;
+
+function md(s){const k=[];
+ s=esc(s).replace(/```\w*\n?([\s\S]*?)(```|$)/g,(m,c)=>'\x01'+(k.push(`<pre><button class="cp">${t('copy')}</button><code>${c}</code></pre>`)-1)+'\x01')
+ .replace(/!\[([^\]\n]*)\]\((https:\/\/image\.pollinations\.ai\/[^\s)]+)\)/g,(m,a,u)=>'\x01'+(k.push('<a href="'+u+'" target="_blank" rel="noopener"><img class="gi" src="'+u+'" alt="'+a+'" loading="lazy" onerror="this.replaceWith(\'⚠️ \'+t(\'eimg\'))"></a>')-1)+'\x01')
+ .replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/^[-*] (.+)$/gm,'<li>$1</li>').replace(/^#{1,4} (.+)$/gm,'<h4>$1</h4>')
+ .replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/(^|[\s(])\*([^*\n]+)\*/g,'$1<i>$2</i>')
+ .replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+ .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g,'$1<a href="$2" target="_blank" rel="noopener">$2</a>')
+ .replace(/<\/(li|h4)>\n/g,'</$1>');
+ return s.replace(/\x01(\d+)\x01/g,(m,i)=>k[i])}
+
+const hint=m=>/^40[13]/.test(m)?t('e401'):/^404/.test(m)?t('e404'):/^429/.test(m)?t('e429'):/Failed to fetch|NetworkError|Load failed/i.test(m)?t('enet'):m;
+function setSt(k){const e=$('#cs');e.style.setProperty('--c',{ok:'#22c55e',err:'#ef4444',idle:'#eab308',demo:'#888'}[k]);e.textContent={ok:t('so'),err:t('se'),idle:C.model||C.pv,demo:t('sd')}[k];e.dataset.st=k}
+function msgEl(m){const d=document.createElement('div'),u=m.r=='user';d.className='m '+m.r;
+ d.innerHTML=`<div>${u?'👤':X}</div><div class="bd">${m.n&&m.n.length?`<div class="f">📎 ${esc(m.n.join(', '))}</div>`:''}<div class="md">${md(m.c)||'…'}</div>${u?'':'<div class="ac"><button data-a="copy">⧉</button><button data-a="re">↻</button><button data-a="say">🔊</button></div>'}</div>`;return d}
+
+function draw(){const ch=cur(),u=D.u[D.cur];
+ $('#list').innerHTML=chats().map(c=>`<div class="it${c.id==cid?' on':''}" data-id="${c.id}"><span>${esc(c.title)}</span><button data-d="${c.id}">✕</button></div>`).join('');
+ $('#usr').innerHTML=u?`<span>👤 ${esc(u.n)}</span><button data-a="out">${t('logout')}</button>`:`<button data-a="in" style="flex:1">${t('login')} / ${t('signup')}</button>`;
+ $('#mn').className=ch&&ch.m.length?'':'e';$('#gr').textContent=t('hello')+(u?' '+u.n:'')+' 👋';
+ $('#ml').replaceChildren(...(ch?ch.m:[]).map(msgEl));
+ $('#ats').innerHTML=att.map((a,i)=>`<span class="f" data-x="${i}">📎 ${esc(a.n)} ✕</span>`).join('');
+ $('#msgs').scrollTop=1e9}
+
+function apply(){const h=document.documentElement;h.lang=C.lang;h.dir=C.lang=='ar'?'rtl':'ltr';h.dataset.th=C.th;
+ $$('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));$$('[data-p]').forEach(e=>e.placeholder=t(e.dataset.p));
+ $('#ll').textContent=C.lang=='ar'?'EN':'ع';
+ const ms=['chat','code','vision','docs','research','voice','creative','image'],N=['Chat','Code','Vision','Documents','Research','Voice','Creative','Image'];
+ $('#fc').innerHTML=ms.map((m,i)=>`<div class="card"><h3>OMARX ${N[i]}</h3><p>${t('m_'+m).split('|')[1]}</p></div>`).join('');
+ $('#ch').innerHTML=ms.filter(m=>m!='voice').map(m=>`<button class="chip${m==mode?' on':''}" data-m="${m}">${t('m_'+m).split('|')[0]}</button>`).join('');
+ const s0=$('#cs').dataset.st;setSt(C.pv=='demo'?'demo':(s0&&s0!='demo'?s0:'idle'));
+ $('#sg').innerHTML=[1,2,3,4].map(i=>`<button data-sg="${i}">${t('s'+i)}</button>`).join('');
+ $('#ok').textContent=t(su?'signup':'login');draw()}
+
+async function*gen(ms){
+ if(C.pv=='demo'){for(const w of t('demo').split(' ')){if(ctrl.signal.aborted)return;await new Promise(r=>setTimeout(r,35));yield w+' '}return}
+ let url,hd={'content-type':'application/json'},bd;const im=m=>m.i||[];
+ if(C.pv=='anthropic'){
+  url='https://api.anthropic.com/v1/messages';Object.assign(hd,{'x-api-key':C.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'});
+  bd={model:C.model||'claude-sonnet-5-5',max_tokens:4096,stream:true,system:SP(),messages:ms.map(m=>({role:m.r,content:im(m).length?[...im(m).map(u=>({type:'image',source:{type:'base64',media_type:'image/jpeg',data:u.split(',')[1]}})),{type:'text',text:full(m)}]:full(m)}))};
+  if(mode=='research')bd.tools=[{type:'web_search_20250305',name:'web_search',max_uses:5}];
+ }else{
+  
+  const fr=C.pv=='free';url=(fr?FREE:C.url).replace(/\/+$/,'')+'/chat/completions';if(C.key&&!fr)hd.authorization='Bearer '+C.key;
+  bd={model:fr?'openai':(C.model||'auto'),stream:true,messages:[{role:'system',content:SP()},...ms.map(m=>({role:m.r,content:im(m).length?[...im(m).map(u=>({type:'image_url',image_url:{url:u}})),{type:'text',text:full(m)}]:full(m)}))]};
+ }
+ const r=await fetch(url,{method:'POST',headers:hd,body:JSON.stringify(bd),signal:ctrl.signal});
+ if(!r.ok)throw Error(r.status+' '+(await r.text()).slice(0,300));
+ const rd=r.body.getReader(),dc=new TextDecoder();let bf='';
+ for(;;){const{done,value}=await rd.read();if(done)return;bf+=dc.decode(value,{stream:true});const ls=bf.split('\n');bf=ls.pop();
+  for(const l of ls){if(l.slice(0,5)!='data:')continue;const s=l.slice(5).trim();if(s=='[DONE]')return;
+   try{const j=JSON.parse(s),d=j.choices?j.choices[0]?.delta?.content:j.delta?.text;if(d)yield d}catch(e){}}}
+}
+
+async function enP(q){if(!/[\u0600-\u06FF]/.test(q))return q;try{const r=await fetch(FREE+'/chat/completions',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'system',content:'Rewrite the user text as a vivid English image-generation prompt. Output only the prompt.'},{role:'user',content:q}]})});const j=await r.json();return(j.choices[0].message.content||q).trim()}catch(e){return q}}
+async function ask(ch){busy=1;ctrl=new AbortController();$('#snd').textContent='■';
+ const hist=ch.m.filter(m=>m.c&&!m.e),bot={r:'assistant',c:''};ch.m.push(bot);draw();
+ if(mode=='image'){const q=await enP(ch.m[ch.m.length-2].c.slice(0,400));bot.c='![img](https://image.pollinations.ai/prompt/'+encodeURIComponent(q)+'?width=1024&height=1024&nologo=true&model=flux&seed='+(Math.random()*1e6|0)+')';busy=0;$('#snd').textContent='➤';save();return draw()}
+ const el=$('#ml').lastElementChild.querySelector('.md');
+ try{for await(const d of gen(hist)){bot.c+=d;el.innerHTML=md(bot.c);$('#msgs').scrollTop=1e9}bot.c=bot.c.replace(/\s*(\*\*|---)?\s*Powered by Pollinations[\s\S]*$/i,'');if(C.pv!='demo'&&bot.c)setSt('ok')}
+ catch(e){if(e.name!='AbortError'){bot.e=1;bot.c+=(bot.c?'\n\n':'')+'⚠️ '+hint(e.message);setSt('err')}}
+ if(!bot.c)ch.m.pop();busy=0;$('#snd').textContent='➤';save();draw()}
+
+function send(){const v=$('#in').value.trim();if(!v&&!att.length)return;
+ let ch=cur();if(!ch){ch={id:Date.now(),title:(v||att[0].n).slice(0,34),m:[]};chats().unshift(ch);cid=ch.id}
+ ch.m.push({r:'user',c:v||t('an'),n:att.map(a=>a.n),i:att.filter(a=>a.im).map(a=>a.im),f:att.filter(a=>a.tx).map(a=>`\n\n[${a.n}]\n${a.tx}`)});
+ att=[];$('#in').value='';$('#in').style.height='';ask(ch)}
+
+const shrink=f=>new Promise((ok,no)=>{const im=new Image;im.onload=()=>{const s=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.8))};im.onerror=no;im.src=URL.createObjectURL(f)});
+async function pdf(f){
+ if(!window.pdfjsLib){await new Promise((o,e)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';s.onload=o;s.onerror=e;document.head.append(s)});pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'}
+ const d=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;let o='';
+ for(let i=1;i<=Math.min(d.numPages,40);i++)o+=(await(await d.getPage(i)).getTextContent()).items.map(x=>x.str).join(' ')+'\n';
+ return o.slice(0,30000)}
+const pick=a=>{$('#file').accept=a;$('#file').click()};
+$('#file').onchange=async e=>{for(const f of e.target.files){try{
+ if(f.type.startsWith('image/'))att.push({n:f.name,im:await shrink(f)});
+ else if(/\.pdf$/i.test(f.name))att.push({n:f.name,tx:await pdf(f)});
+ else att.push({n:f.name,tx:(await f.text()).slice(0,30000)})}catch(x){alert(f.name+' ✕')}}
+ e.target.value='';draw()};
+
+const H=async(p,s)=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s+p)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+function authOpen(s){su=s;$('#atl').textContent=t(s?'signup':'login');$('#nm').style.display=s?'':'none';$('#ok').textContent=t(s?'signup':'login');$('#sw').textContent=t(s?'login':'signup');$('#ae').textContent='';op('#auth')}
+$('#sw').onclick=()=>authOpen(!su);
+$('#ok').onclick=async()=>{const e=$('#em').value.trim().toLowerCase(),p=$('#pw').value,E=m=>$('#ae').textContent=t(m);
+ if(!e.includes('@')||p.length<6)return E('bad');
+ try{if(su){if(D.u[e])return E('exists');const s=crypto.randomUUID();D.u[e]={n:$('#nm').value.trim()||e.split('@')[0],s,h:await H(p,s)}}
+ else{const u=D.u[e];if(!u||u.h!=await H(p,u.s))return E('wrong')}}
+ catch(x){return $('#ae').textContent='⚠ HTTPS / localhost'}
+ D.cur=e;cid=0;save();cl('#auth');enter()};
+
+function openSet(){$('#s_lang').value=C.lang;$('#s_th').value=C.th;$('#s_pv').value=C.pv;$('#s_url').value=C.url;$('#s_key').value=C.key;$('#s_model').value=C.model;$('#s_sys').value=C.sys;$('#s_mem').checked=C.mem;$('#s_mt').value=D.m[D.cur]||'';op('#sett')}
+$('#sv').onclick=()=>{const sg=[C.pv,C.url,C.key,C.model].join();Object.assign(C,{lang:$('#s_lang').value,th:$('#s_th').value,pv:$('#s_pv').value,url:$('#s_url').value.trim(),key:$('#s_key').value.trim(),model:$('#s_model').value.trim(),sys:$('#s_sys').value,mem:$('#s_mem').checked});D.m[D.cur]=$('#s_mt').value;if(sg!=[C.pv,C.url,C.key,C.model].join())$('#cs').dataset.st='';save();cl('#sett');apply()};
+$('#s_pre').onchange=e=>{if(e.target.value){$('#s_url').value=e.target.value;$('#s_pv').value='openai'}};
+$('#tc').onclick=async()=>{const o=$('#tr'),pv=$('#s_pv').value;if(pv=='demo')return o.textContent=t('demo');
+ const old={...C};Object.assign(C,{pv,url:$('#s_url').value.trim(),key:$('#s_key').value.trim(),model:$('#s_model').value.trim()});ctrl=new AbortController();o.textContent='…';
+ try{for await(const d of gen([{r:'user',c:'Reply with the word OK'}])){break}o.textContent='✅ '+t('ok');setSt('ok')}catch(e){o.textContent='❌ '+hint(e.message);setSt('err')}
+ ctrl.abort();Object.assign(C,old)};
+$('#ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(chats(),null,1)],{type:'application/json'}));a.download='omarx-chats.json';a.click()};
+$('#dl').onclick=()=>{if(confirm(t('cfa'))){delete D.c[D.cur];delete D.m[D.cur];delete D.u[D.cur];D.cur='guest';cid=0;save();cl('#sett');draw()}};
+
+const enter=()=>{$('#land').style.display='none';$('#app').classList.add('on');draw()};
+$('#go').onclick=enter;$('#lli').onclick=()=>authOpen(0);$('#lsu').onclick=()=>authOpen(1);
+$('#lt').onclick=()=>{C.th=C.th=='dark'?'light':'dark';save();apply()};
+$('#ll').onclick=()=>{C.lang=C.lang=='ar'?'en':'ar';save();apply()};
+$('#nc').onclick=()=>{cid=0;att=[];$('#sd').classList.remove('o');draw()};
+$('#bm').onclick=()=>$('#sd').classList.toggle('o');
+$('#bh').onclick=()=>{$('#land').style.display='';$('#app').classList.remove('on')};
+$('#bs').onclick=openSet;$('#be').onclick=()=>op('#ed');
+let EI=null,EF={},ET=[];const cv=$('#cv'),cx=cv.getContext('2d');
+function eDraw(){if(!EI)return;const q=EF.r%2,w=q?EI.height:EI.width,h=q?EI.width:EI.height;cv.width=w;cv.height=h;
+ cx.filter=`brightness(${$('#e_b').value}%) contrast(${$('#e_c').value}%) saturate(${$('#e_s').value}%) blur(${$('#e_l').value}px)`+(EF.g?' grayscale(1)':'')+(EF.p?' sepia(1)':'');
+ cx.save();cx.translate(w/2,h/2);cx.rotate(EF.r*Math.PI/2);if(EF.x)cx.scale(-1,1);cx.drawImage(EI,-EI.width/2,-EI.height/2);cx.restore();cx.filter='none';
+ cx.font=`bold ${Math.round(w/12)}px sans-serif`;cx.textAlign='center';cx.lineWidth=w/120;cx.strokeStyle='#000';cx.fillStyle='#fff';
+ ET.forEach(([y,v])=>{cx.strokeText(v,w/2,h*y);cx.fillText(v,w/2,h*y)})}
+$('#e_open').onclick=()=>$('#e_f').click();
+$('#e_f').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image;im.onload=()=>{EI=im;EF={g:0,p:0,r:0,x:0};ET=[];['b','c','s'].forEach(k=>$('#e_'+k).value=100);$('#e_l').value=0;eDraw()};im.src=URL.createObjectURL(f);e.target.value=''};
+['b','c','s','l'].forEach(k=>$('#e_'+k).oninput=eDraw);
+$('#e_g').onclick=()=>{EF.g^=1;eDraw()};$('#e_p').onclick=()=>{EF.p^=1;eDraw()};$('#e_r').onclick=()=>{EF.r=((EF.r||0)+1)%4;eDraw()};$('#e_x').onclick=()=>{EF.x^=1;eDraw()};
+$('#e_ta').onclick=()=>{const v=$('#e_t').value.trim();if(v){ET.push([.9-ET.length*.12,v]);$('#e_t').value='';eDraw()}};
+$('#e_dl').onclick=()=>{if(EI)cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='omarx-edit.png';a.click()})};
+$('#clip').onclick=()=>pick('image/*,.pdf,.txt,.md,.csv,.json,.js,.py,.html,.css,.log');
+$('#snd').onclick=()=>busy?ctrl.abort():send();
+$('#in').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();busy||send()}};
+$('#in').oninput=e=>{e.target.style.height='auto';e.target.style.height=e.target.scrollHeight+'px'};
+$('#mic').onclick=()=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return alert(t('nov'));const r=new R;r.lang=C.lang=='ar'?'ar-EG':'en-US';r.onresult=e=>{$('#in').value+=' '+e.results[0][0].transcript};r.start()};
+
+document.addEventListener('click',e=>{const g=s=>e.target.closest(s);let b;
+ if(e.target.classList.contains('ov'))return e.target.classList.remove('on');
+ if(b=g('[data-cl]'))return b.closest('.ov').classList.remove('on');
+ if(b=g('[data-d]')){if(confirm(t('cf'))){D.c[D.cur]=chats().filter(c=>c.id!=b.dataset.d);if(cid==b.dataset.d)cid=0;save();draw()}return}
+ if(b=g('[data-id]')){cid=+b.dataset.id;$('#sd').classList.remove('o');return draw()}
+ if(b=g('.chip')){mode=b.dataset.m;if(mode=='vision')pick('image/*');if(mode=='docs')pick('.pdf,.txt,.md,.csv,.json,.js,.py,.html,.css');return apply()}
+ if(b=g('.cp'))return navigator.clipboard.writeText(b.nextElementSibling.textContent);
+ if(b=g('[data-sg]')){$('#in').value=t('s'+b.dataset.sg);$('#in').focus();return}
+ if(b=g('[data-x]')){att.splice(+b.dataset.x,1);return draw()}
+ if(b=g('[data-pg]')){$('#pt').textContent=t(b.dataset.pg);$('#pb').textContent=t('c_'+b.dataset.pg);return op('#pg')}
+ if(b=g('[data-a]')){const a=b.dataset.a,ch=cur(),i=[...$('#ml').children].indexOf(g('.m'));
+  if(a=='out'){D.cur='guest';cid=0;save();draw()}
+  else if(a=='in')authOpen(0);
+  else if(a=='copy')navigator.clipboard.writeText(ch.m[i].c);
+  else if(a=='say'){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(ch.m[i].c);u.lang=C.lang=='ar'?'ar-SA':'en-US';speechSynthesis.speak(u)}
+  else if(a=='re'&&!busy){ch.m.splice(i);ask(ch)}}
+});
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+apply();
+addEventListener('load',()=>setTimeout(()=>$('#spl').classList.add('h'),600));setTimeout(()=>$('#spl').classList.add('h'),3500);
+</script>
+</body>
+</html>
